@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1" />
+  <title>Solpet | Inicio</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="index.html" class="brand">Solpet</a>
+      <button id="menu-btn" class="menu-btn" aria-label="Abrir menú">
+        ☰
+      </button>
+      <nav id="main-nav" class="main-nav">
+        <a href="index.html">Inicio</a>
+        <a href="productos.html">Productos</a>
+        <a href="carrito.html" id="link-carrito">Carrito (<span id="cart-count">0</span>)</a>
+        <a href="#contacto">Contacto</a>
+        
+      </nav>
+    </div>
+  </header>
+
+  <main class="container">
+    <section class="hero">
+      <h1>Tienda Veterinaria Virtual</h1>
+      <p>Productos y accesorios para tus mascotas, envío a todo el país.</p>
+      <a class="btn" href="productos.html">Ver productos</a>
+    </section>
+
+    <section class="featured">
+      <h2>Destacados</h2>
+      <div id="featured-grid" class="grid"></div>
+    </section>
+
+    <section id="contacto" class="contact">
+      <h2>Contacto</h2>
+      <p>Correo: tienda@vetstore.com • Tel: +57 300 000 0000</p>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container">
+      <p>© <span id="year"></span> Solpet - Tienda virtual veterinaria</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>

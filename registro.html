@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Registro - VetStore</title>
+  <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header class="site-header">
+  <div class="container header-inner">
+    <a href="index.html" class="brand">Solpet</a>
+
+    <button id="menu-btn" class="menu-btn">☰</button>
+
+    <nav class="main-nav" id="main-nav">
+      <a href="index.html">Inicio</a>
+      <a href="productos.html">Productos</a>
+      <a href="carrito.html">Carrito (<span id="cart-count">0</span>)</a>
+      <a id="login-link" href="login.html">Ingresar</a>
+      <a id="logout-link" style="display:none;">Salir</a>
+    </nav>
+  </div>
+</header>
+
+<div class="container">
+  <h1>Crear Cuenta</h1>
+
+  <input id="reg-name" type="text" placeholder="Nombre">
+  <input id="reg-email" type="email" placeholder="Correo">
+  <input id="reg-pass" type="password" placeholder="Contraseña">
+
+  <button class="btn" onclick="registerUser()">Registrarse</button>
+</div>
+
+<footer class="site-footer">
+  <p>Solpet © <span id="year"></span></p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
